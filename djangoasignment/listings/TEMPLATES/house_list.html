@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>available  houses</h1>
+
+<ul>
+    <li>
+        <a href="{% url 'house_detail'%}">
+            bedsitter - ksh 6,000
+
+        </a>
+    </li>
+    <li>
+        <a href="{% url 'house_detail' %}">
+        one bedroom - ksh 12,000
+        </a>
+    </li>
+    <li>
+        <a href="{% url 'house_detail' %}">
+        two bedroom - ksh 18,000
+        </a>
+    </li>
+</ul>
+{% endblock %}

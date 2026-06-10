@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>bedsitter</h1>
+
+<p><strong>Location:</strong> Mombasa</p>
+<p><strong>price:</strong>ksh 6,000</p>
+
+<h2>one bedroom</h2>
+<p><strong>location:</strong>mombasa</p>
+<p><strong>price:</strong>ksh 12000</p>
+
+<h3>two bedroom</h3>
+
+<p><strong>location:</strong>voi</p>
+<p><strong>price:</strong> ksh 18000</p>
+
+<p>
+    a spacious houses located near public transport and shops.
+    no deposit.running water available.
+</p>
+
+<a href="{% url 'house_list' %}">
+    back to house list
+</a>
+{% endblock %}

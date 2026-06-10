@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1> WELCOME TO MBC HOUSE HUNTING</h1>
+
+<p> find affordable houses and appartments, near you.
+</p>
+
+<a href="{% url 'house_list' %}">
+    view available houses
+</a>
+{% endblock %}
